@@ -1,6 +1,6 @@
 # SMLM_Lib
 
-SMLM_Lib is a Python library in SMLM developed in the Nanoscopy Laboratory at the City College of New York. 
+SMLM_Lib is a Python library in SMLM developed in Applied and Embodied AI (AEAI) Lab at the City College of New York. 
 
 SMLM_Lib can be broadly applied to modeling, theoretical analysis, simulation, image reconstruction, performance benchmarking and evaluation in SMLM. 
 
@@ -53,5 +53,5 @@ The views and conclusions contained in this document are those of the authors an
 [1] Y. Sun, "Localization precision of stochastic optical localization nanoscopy using single frames," J. Biomed. Optics, 18(11), 111418-14(2013). 
 
 ## Contact
-Yi Sun, Electrical Engineering Department, Nanoscopy Laboratory, The City College of City University of New York, New York, NY 10031, USA. E-mail: ysun@ccny.cuny.edu
+Yi Sun, Electrical Engineering Department, AEAI Laboratory, The City College of City University of New York, New York, NY 10031, USA. E-mail: ysun@ccny.cuny.edu
 
