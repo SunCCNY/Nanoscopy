@@ -29,7 +29,7 @@ import time
 import torch
 import matplotlib.pyplot as plt
 
-ROOT = r"K:\Research_KB"   # <- change to your actual path
+ROOT = r"G:\SMLM\Papers"   # <- change to your actual path
 sys.path.append(ROOT)
 
 from SMLM_Lib import (
