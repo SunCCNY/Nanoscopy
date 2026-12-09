@@ -14,3 +14,7 @@ Preprint and Python codes for the paper:
 - Point the drivers to SMLM_Lib by adding the path of SMLM_Lib to the root. 
 
 - Run the three drivers will generate the five figures in the paper.
+
+## Folder \Revision-scripts
+
+The folder \Revision-scripts contains scripts to respond to the 1st review. 
